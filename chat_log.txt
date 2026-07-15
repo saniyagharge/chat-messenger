@@ -1,0 +1,5 @@
+[2026-07-15 20:04:14] SERVER: Server starting on port 5050
+[2026-07-15 20:04:51] SERVER: Client connected: /127.0.0.1
+[2026-07-15 20:04:51] CLIENT: Connected to server
+[2026-07-15 20:05:18] SERVER: enter
+[2026-07-15 20:05:18] SERVER: enter
